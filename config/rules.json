@@ -1,0 +1,33 @@
+{
+  "technical_thresholds": {
+    "strong_oversold_rsi": 30,
+    "watch_oversold_rsi": 35,
+    "rsi_recover_trigger": 40,
+    "overheated_rsi": 75,
+    "kdj_j_oversold": 10,
+    "kdj_j_overheated": 100,
+    "boll_lower_tolerance": 0.02,
+    "ma20_negative_bias": -0.08,
+    "ma20_positive_bias_overheated": 0.18,
+    "volume_expansion_ratio": 1.3,
+    "volume_shrink_ratio": 0.75
+  },
+  "signal_weights": {
+    "oversold_reversal": 0.35,
+    "right_side_pullback": 0.25,
+    "trend_quality": 0.2,
+    "risk_penalty": 0.2
+  },
+  "action_rules": {
+    "buy": "Only when oversold starts to recover or a right-side pullback holds MA10/MA20 with improving volume.",
+    "add": "Only when the trend remains above MA20/MA60 and price is not far above MA20.",
+    "hold": "Use when signal quality is mixed and no clear trigger appears.",
+    "reduce": "Use when RSI/KDJ/BOLL show overheating, price is extended, or volume divergence appears.",
+    "clear": "Use when MA20 and MA60 break together, bearish MACD expands, or original thesis fails."
+  },
+  "reporting": {
+    "previous_reports_to_reference": 3,
+    "top_watch_count": 5,
+    "timezone": "Asia/Shanghai"
+  }
+}

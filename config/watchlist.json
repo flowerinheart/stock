@@ -1,0 +1,356 @@
+{
+  "a_share_indices": [
+    {
+      "code": "000001",
+      "name": "上证指数",
+      "symbol": "sh000001"
+    },
+    {
+      "code": "000688",
+      "name": "科创50",
+      "symbol": "sh000688"
+    },
+    {
+      "code": "399006",
+      "name": "创业板指",
+      "symbol": "sz399006"
+    }
+  ],
+  "global_indices": [
+    {
+      "name": "S&P 500",
+      "sina_us_symbol": ".INX",
+      "yahoo_symbol": "^GSPC"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "sina_us_symbol": ".IXIC",
+      "yahoo_symbol": "^IXIC"
+    },
+    {
+      "name": "Philadelphia Semiconductor Index",
+      "yahoo_symbol": "^SOX",
+      "ak_macro": "macro_global_sox_index"
+    },
+    {
+      "name": "Hang Seng Index",
+      "hk_index_symbol": "HSI",
+      "yahoo_symbol": "^HSI"
+    },
+    {
+      "name": "Hang Seng Tech",
+      "hk_index_symbol": "HSTECH",
+      "yahoo_symbol": "HSTECH.HK"
+    },
+    {
+      "name": "Nikkei 225",
+      "sina_global_symbol": "日经225指数",
+      "eastmoney_symbol": "日经225",
+      "yahoo_symbol": "^N225"
+    },
+    {
+      "name": "KOSPI",
+      "sina_global_symbol": "首尔综合指数",
+      "eastmoney_symbol": "韩国KOSPI",
+      "yahoo_symbol": "^KS11"
+    }
+  ],
+  "sectors": [
+    {
+      "name": "食品饮料",
+      "focus": "消费复苏、估值修复、业绩稳定性、现金流和防御属性"
+    },
+    {
+      "name": "医疗",
+      "focus": "政策风险、创新药/医疗器械景气度、估值修复和业绩拐点"
+    },
+    {
+      "name": "半导体",
+      "focus": "国产替代、晶圆制造、设备材料、先进封装和AI算力链"
+    },
+    {
+      "name": "光模块",
+      "focus": "800G/1.6T、CPO、海外AI资本开支和估值拥挤度"
+    },
+    {
+      "name": "消费电子",
+      "focus": "AI终端、苹果链、XR、机器人零部件和周期复苏"
+    },
+    {
+      "name": "商业卫星",
+      "focus": "卫星制造、通信载荷、遥感红外、星座建设和订单兑现"
+    },
+    {
+      "name": "机器人",
+      "focus": "减速器、关节模组、传感器、控制器和量产节奏"
+    },
+    {
+      "name": "光伏",
+      "focus": "供给侧出清、价格拐点、技术路线和现金流风险"
+    }
+  ],
+  "sector_boards": [
+    {
+      "name": "食品饮料",
+      "ths_symbols": [
+        "食品加工制造",
+        "饮料制造",
+        "白酒"
+      ]
+    },
+    {
+      "name": "房地产",
+      "ths_symbols": [
+        "房地产"
+      ]
+    },
+    {
+      "name": "半导体",
+      "ths_symbols": [
+        "半导体"
+      ]
+    },
+    {
+      "name": "新能源",
+      "ths_symbols": [
+        "电池",
+        "光伏设备"
+      ]
+    },
+    {
+      "name": "光伏",
+      "ths_symbols": [
+        "光伏设备"
+      ]
+    },
+    {
+      "name": "机器人",
+      "ths_symbols": [
+        "自动化设备",
+        "通用设备",
+        "专用设备"
+      ]
+    },
+    {
+      "name": "消费电子",
+      "ths_symbols": [
+        "消费电子"
+      ]
+    },
+    {
+      "name": "光模块",
+      "ths_symbols": [
+        "通信设备"
+      ]
+    },
+    {
+      "name": "医疗",
+      "ths_symbols": [
+        "医疗服务",
+        "医疗器械"
+      ]
+    },
+    {
+      "name": "商业航天",
+      "ths_symbols": [
+        "国防军工",
+        "通信设备"
+      ]
+    },
+    {
+      "name": "电池",
+      "ths_symbols": [
+        "电池"
+      ]
+    },
+    {
+      "name": "储能",
+      "ths_symbols": [
+        "电池",
+        "电网设备"
+      ]
+    },
+    {
+      "name": "电网设备",
+      "ths_symbols": [
+        "电网设备"
+      ]
+    }
+  ],
+  "stocks": [
+    {
+      "code": "002706",
+      "name": "良信股份",
+      "sector": "DC保护/低压电器",
+      "thesis": "AI数据中心高压直流配电、低压电器、直流保护扩散"
+    },
+    {
+      "code": "002138",
+      "name": "顺络电子",
+      "sector": "磁性元件/电感",
+      "thesis": "AI服务器电源密度提升带动电感和磁性元件升级"
+    },
+    {
+      "code": "002782",
+      "name": "可立克",
+      "sector": "磁性元件/变压器",
+      "thesis": "高功率电源、平面变压器和磁性元件弹性"
+    },
+    {
+      "code": "300373",
+      "name": "扬杰科技",
+      "sector": "功率器件",
+      "thesis": "AI电源、UPS、HVDC、工业电源复苏带动功率半导体"
+    },
+    {
+      "code": "605111",
+      "name": "新洁能",
+      "sector": "功率器件",
+      "thesis": "MOSFET/IGBT受益于AI电源链和工业需求修复"
+    },
+    {
+      "code": "300913",
+      "name": "兆龙互连",
+      "sector": "DAC/AEC高速铜缆",
+      "thesis": "AI集群短距互连、低功耗铜缆方案"
+    },
+    {
+      "code": "600885",
+      "name": "宏发股份",
+      "sector": "继电器/直流接触器",
+      "thesis": "AI数据中心配电保护、直流接触器、继电器需求扩散"
+    },
+    {
+      "code": "000977",
+      "name": "浪潮信息",
+      "sector": "AI服务器ODM",
+      "thesis": "AI服务器整机和国产算力基础设施"
+    },
+    {
+      "code": "000938",
+      "name": "紫光股份",
+      "sector": "交换机/网络设备",
+      "thesis": "AI数据中心网络、交换机、新华三服务器与网络设备"
+    },
+    {
+      "code": "300308",
+      "name": "中际旭创",
+      "sector": "光模块",
+      "thesis": "海外AI集群带动800G/1.6T光模块需求，但需监控高位拥挤度"
+    },
+    {
+      "code": "688012",
+      "name": "中微公司",
+      "sector": "半导体设备",
+      "thesis": "刻蚀和薄膜设备国产替代，受益晶圆厂和先进制程资本开支"
+    },
+    {
+      "code": "688072",
+      "name": "拓荆科技",
+      "sector": "半导体设备",
+      "thesis": "薄膜沉积设备国产替代，关注订单、毛利率和估值分位"
+    },
+    {
+      "code": "688002",
+      "name": "睿创微纳",
+      "sector": "商业卫星/红外感知",
+      "thesis": "红外、商业卫星、自动驾驶和低空感知多场景复用"
+    },
+    {
+      "code": "688008",
+      "name": "澜起科技",
+      "sector": "半导体/AI服务器芯片",
+      "thesis": "内存接口、PCIe Retimer和AI服务器高速互连"
+    },
+    {
+      "code": "688041",
+      "name": "海光信息",
+      "sector": "半导体/AI芯片",
+      "thesis": "国产CPU/DCU和算力基础设施，关注估值和订单兑现"
+    },
+    {
+      "code": "688981",
+      "name": "中芯国际",
+      "sector": "半导体制造",
+      "thesis": "国产晶圆制造核心资产，关注景气周期、资本开支和估值"
+    },
+    {
+      "code": "688347",
+      "name": "华虹公司",
+      "sector": "半导体制造",
+      "thesis": "特色工艺晶圆代工，关注功率、MCU和产能利用率修复"
+    },
+    {
+      "code": "002956",
+      "name": "西麦食品",
+      "sector": "食品饮料",
+      "thesis": "燕麦食品消费品，关注消费复苏、渠道和盈利质量"
+    },
+    {
+      "code": "688170",
+      "name": "德龙激光",
+      "sector": "半导体/消费电子设备",
+      "thesis": "精密激光加工设备，关注半导体、新能源和消费电子订单"
+    },
+    {
+      "code": "603345",
+      "name": "安井食品",
+      "sector": "食品饮料",
+      "thesis": "速冻食品龙头，关注消费复苏、渠道库存和利润率"
+    },
+    {
+      "code": "600519",
+      "name": "贵州茅台",
+      "sector": "食品饮料",
+      "thesis": "白酒龙头和防御资产，关注批价、库存和估值修复"
+    },
+    {
+      "code": "000858",
+      "name": "五粮液",
+      "sector": "食品饮料",
+      "thesis": "高端白酒核心资产，关注批价、渠道库存和消费预期"
+    },
+    {
+      "code": "002129",
+      "name": "TCL中环",
+      "sector": "光伏",
+      "thesis": "硅片和光伏制造，关注供给侧出清和现金流风险"
+    },
+    {
+      "code": "600438",
+      "name": "通威股份",
+      "sector": "光伏",
+      "thesis": "硅料和电池片，关注价格拐点、亏损收窄和行业反内卷"
+    },
+    {
+      "code": "300502",
+      "name": "新易盛",
+      "sector": "光模块",
+      "thesis": "高速光模块高弹性标的，关注海外AI需求和高位风险"
+    },
+    {
+      "code": "002463",
+      "name": "沪电股份",
+      "sector": "PCB/AI服务器板卡",
+      "thesis": "AI服务器PCB核心资产，关注订单兑现和估值拥挤度"
+    },
+    {
+      "code": "600118",
+      "name": "中国卫星",
+      "sector": "商业卫星",
+      "thesis": "卫星制造和空间基础设施，关注星座建设订单兑现"
+    },
+    {
+      "code": "600879",
+      "name": "航天电子",
+      "sector": "商业卫星/航天电子",
+      "thesis": "航天电子设备和卫星链，关注订单节奏和军工估值"
+    },
+    {
+      "code": "688017",
+      "name": "绿的谐波",
+      "sector": "机器人",
+      "thesis": "谐波减速器核心标的，关注人形机器人量产节奏和估值"
+    }
+  ]
+}
